@@ -4,7 +4,6 @@ import {
   EyeOff,
   HelpCircle,
   Loader2,
-  Lock,
   Search,
   SlidersHorizontal,
   UserPlus,
@@ -87,8 +86,12 @@ export function AuthLoginView({
     <div className="mx-auto max-w-md space-y-4">
       <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6">
         <div className="mb-4 flex items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-indigo-100 bg-indigo-50 text-indigo-700">
-            <Lock className="h-4 w-4" strokeWidth={1.85} />
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-slate-200 bg-white p-1.5 shadow-xs">
+            <img
+              src="/logo-sena.png"
+              alt="Logo SENA"
+              className="h-full w-full object-contain"
+            />
           </div>
           <div>
             <h2 className="text-lg font-bold text-slate-950">Iniciar Sesión</h2>

@@ -1,6 +1,5 @@
 import {
   BookOpen,
-  ClipboardCheck,
   Cloud,
   Database,
   Eye,
@@ -54,8 +53,12 @@ export function HeaderBar({
         <div className="flex items-center justify-between gap-2 py-3">
           {/* Marca */}
           <div className="flex min-w-0 flex-1 items-center gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-sm shadow-indigo-600/20">
-              <ClipboardCheck className="h-5 w-5" />
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-slate-200/90 bg-white p-1 shadow-xs">
+              <img
+                src="/logo-sena.png"
+                alt="Logo SENA"
+                className="h-full w-full object-contain"
+              />
             </div>
             <div className="min-w-0">
               <div className="flex flex-wrap items-center gap-2">
